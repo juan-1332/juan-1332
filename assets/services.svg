@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1d35"/><stop offset=".6" stop-color="#080f1f"/><stop offset="1" stop-color="#0b182c"/></linearGradient>
+ <style>
+  .t{font:800 21px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#f1f5f9}
+  .d{font:400 15px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#94a3b8}
+  .k{font:900 28px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;opacity:.24}
+  @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .up{animation:up .8s ease-out both}
+ </style>
+</defs>
+<g class="up" style="animation-delay:0.00s">
+ <rect x="1.5" y="1.5" width="291" height="227" rx="22" fill="url(#bg)" stroke="#00f2fe" stroke-opacity=".48" stroke-width="1.5"/>
+ <rect x="28" y="0" width="60" height="4" rx="2" fill="#00f2fe"/>
+ <g transform="translate(28,28)">
+  <rect width="52" height="52" rx="16" fill="#070d1c" fill-opacity=".7" stroke="#00f2fe" stroke-opacity=".8"/>
+  <g transform="translate(26,26)" fill="none" stroke="#00f2fe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-11" width="26" height="22" rx="4"/><path d="M-13 -4h26"/><path d="M-5 2l-3 3 3 3M5 2l3 3-3 3"/></g>
+ </g>
+ <text x="262" y="62" text-anchor="end" class="k" fill="#00f2fe">01</text>
+ <text x="28" y="118" class="t">Desarrollo Web</text>
+ <text y="150" class="d"><tspan x="28" dy="0">Sitios y apps responsivas con</tspan><tspan x="28" dy="23">JavaScript, HTML5, CSS3,</tspan><tspan x="28" dy="23">React, Next.js y Vercel.</tspan></text>
+</g><g class="up" style="animation-delay:0.12s">
+ <rect x="304.5" y="1.5" width="291" height="227" rx="22" fill="url(#bg)" stroke="#4facfe" stroke-opacity=".48" stroke-width="1.5"/>
+ <rect x="331" y="0" width="60" height="4" rx="2" fill="#4facfe"/>
+ <g transform="translate(331,28)">
+  <rect width="52" height="52" rx="16" fill="#070d1c" fill-opacity=".7" stroke="#4facfe" stroke-opacity=".8"/>
+  <g transform="translate(26,26)" fill="none" stroke="#4facfe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="-9" cy="-8" r="4"/><circle cx="9" cy="8" r="4"/><path d="M-9 -4v4a4 4 0 0 0 4 4h10"/></g>
+ </g>
+ <text x="565" y="62" text-anchor="end" class="k" fill="#4facfe">02</text>
+ <text x="331" y="118" class="t">Automatización e IA</text>
+ <text y="150" class="d"><tspan x="331" dy="0">Flujos inteligentes con n8n,</tspan><tspan x="331" dy="23">WhatsApp + Evolution API</tspan><tspan x="331" dy="23">para negocios locales.</tspan></text>
+</g><g class="up" style="animation-delay:0.24s">
+ <rect x="607.5" y="1.5" width="291" height="227" rx="22" fill="url(#bg)" stroke="#00ff87" stroke-opacity=".48" stroke-width="1.5"/>
+ <rect x="634" y="0" width="60" height="4" rx="2" fill="#00ff87"/>
+ <g transform="translate(634,28)">
+  <rect width="52" height="52" rx="16" fill="#070d1c" fill-opacity=".7" stroke="#00ff87" stroke-opacity=".8"/>
+  <g transform="translate(26,26)" fill="none" stroke="#00ff87" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-8" rx="11" ry="4"/><path d="M-11 -8v16c0 2.2 4.9 4 11 4s11-1.8 11-4V-8M-11 0c0 2.2 4.9 4 11 4s11-1.8 11-4"/></g>
+ </g>
+ <text x="868" y="62" text-anchor="end" class="k" fill="#00ff87">03</text>
+ <text x="634" y="118" class="t">Datos &amp; Lógica</text>
+ <text y="150" class="d"><tspan x="634" dy="0">Python estructurado y bases</tspan><tspan x="634" dy="23">de datos en la nube con</tspan><tspan x="634" dy="23">Supabase y persistencia real.</tspan></text>
+</g><g class="up" style="animation-delay:0.36s">
+ <rect x="910.5" y="1.5" width="291" height="227" rx="22" fill="url(#bg)" stroke="#a78bfa" stroke-opacity=".48" stroke-width="1.5"/>
+ <rect x="937" y="0" width="60" height="4" rx="2" fill="#a78bfa"/>
+ <g transform="translate(937,28)">
+  <rect width="52" height="52" rx="16" fill="#070d1c" fill-opacity=".7" stroke="#a78bfa" stroke-opacity=".8"/>
+  <g transform="translate(26,26)" fill="none" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -9l-8 9 8 9M6 -9l8 9-8 9"/></g>
+ </g>
+ <text x="1171" y="62" text-anchor="end" class="k" fill="#a78bfa">04</text>
+ <text x="937" y="118" class="t">Sistemas &amp; Infra</text>
+ <text y="150" class="d"><tspan x="937" dy="0">Base sólida en sistemas SENA,</tspan><tspan x="937" dy="23">Git/GitHub, Docker, Nginx</tspan><tspan x="937" dy="23">y metodologías ágiles Scrum.</tspan></text>
+</g>
+</svg>

@@ -1,84 +1,152 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/cards/hero-light.svg" />
-    <img src="assets/cards/hero-dark.svg" width="100%" alt="Juan Pablo Castro Manrique" />
-  </picture>
-</p>
-
-<!-- Typing Dynamic Banner -->
+<!-- ═══════════════ HERO ═══════════════ -->
 <p align="center">
   <a href="https://juan-1332.github.io/Portafolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=21&pause=1100&color=00F2FE&center=true&vCenter=true&width=680&lines=T%C3%A9cnico+en+Sistemas+%7C+Desarrollador+en+Formaci%C3%B3n;Python+%E2%80%A2+JavaScript+%E2%80%A2+n8n+%E2%80%A2+Supabase;Desarrollo+Web+%26+Automatizaciones+(WhatsApp+%2B+IA);Si+lo+puedes+so%C3%B1ar%2C+lo+puedes+lograr" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Quick Action Badges -->
-<p align="center">
-  <a href="https://juan-1332.github.io/Portafolio/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portafolio-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00F2FE" alt="Portafolio" />
-  </a>
-  <a href="https://wa.me/573208301332" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="mailto:juancastrom55@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="assets/hero.svg" width="100%" alt="Juan Pablo Castro — Técnico en Sistemas y Desarrollador en Formación" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juan-1332&label=Profile%20Views&color=0284c7&style=flat-square" alt="Profile Views" />
+  <a href="https://juan-1332.github.io/Portafolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=720&lines=T%C3%A9cnico+en+Sistemas+%7C+Desarrollador+en+Formaci%C3%B3n;Python+%E2%80%A2+JavaScript+%E2%80%A2+n8n+%E2%80%A2+Supabase;Desarrollo+Web+%26+Automatizaciones+(WhatsApp+%2B+IA);Si+lo+puedes+so%C3%B1ar%2C+lo+puedes+lograr" alt="Typing SVG" />
+  </a>
 </p>
 
----
+<p align="center">
+  <a href="https://juan-1332.github.io/Portafolio/"><img src="https://img.shields.io/badge/Portafolio-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00F2FE" alt="Portafolio" /></a>
+  <a href="https://wa.me/573208301332"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:juancastrom55@gmail.com"><img src="https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-### 👨‍💻 Sobre Mí
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=juan-1332&label=Visitas&color=0284c7&style=flat-square" alt="Visitas al perfil" />
+  <img src="https://img.shields.io/github/followers/juan-1332?label=Seguidores&style=flat-square&color=00f2fe&labelColor=080d1a&logo=github" alt="Seguidores" />
+  <img src="https://img.shields.io/badge/Pinchote%2C_Santander-080d1a?style=flat-square&logo=googlemaps&logoColor=00f2fe" alt="Pinchote, Santander, Colombia" />
+  <img src="https://img.shields.io/badge/UIS-Admitido-00ff87?style=flat-square&labelColor=080d1a" alt="UIS Admitido" />
+</p>
 
-Soy **Técnico en Sistemas Teleinformáticos (SENA)** y **Desarrollador de Software en formación en Campuslands** (con contrato de aprendizaje en **Pragma S.A.**), admitido en **Ingeniería en Sistemas en la UIS**. Desde **Pinchote, Santander, Colombia**, combino bases sólidas en sistemas con desarrollo web y automatización de procesos para construir soluciones prácticas orientadas a problemas reales.
+<br/>
 
-- 🔭 **Enfocado en:** desarrollo de aplicaciones web y automatizaciones de flujos de trabajo (WhatsApp + IA con **n8n** y **Supabase**).
-- 🚀 **Emprendimiento:** cofundador de **Overworks**, impulsando sitios web y automatizaciones reales para negocios locales.
-- 📈 **Mejorando conocimientos en:** **React**, **Next.js**, **Docker**, **Nginx**, **Evolution API** y despliegues en **Vercel**.
-- 🤝 **Forma de trabajo:** proactivo, disciplinado, paciente y autodidacta, habituado al trabajo en equipo bajo metodologías ágiles (**Scrum**).
+<!-- ═══════════════ 01 · SOBRE MÍ ═══════════════ -->
+<img src="assets/headers/sobre-mi.svg" width="100%" alt="01 — Sobre mí" />
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+Soy **Técnico en Sistemas Teleinformáticos (SENA)** y **Desarrollador de Software en formación en Campuslands** (con contrato de aprendizaje en **Pragma S.A.**), admitido en **Ingeniería en Sistemas en la UIS**. Desde Pinchote, Santander, combino bases sólidas en sistemas con desarrollo web y automatización de procesos para construir soluciones prácticas orientadas a problemas reales.
+
+- 💻 **Construyo:** sitios web, aplicaciones conectadas a **Supabase** y soluciones digitales para negocios locales.
+- 🤖 **Automatizo:** flujos de trabajo de **WhatsApp + IA** con **n8n** y **Evolution API** como cofundador de **Overworks**.
+- 📈 **Mejorando conocimientos en:** **React**, **Next.js**, **Docker**, **Nginx** y despliegues continuos en **Vercel**.
+- 🤝 **En equipo:** proactivo, paciente, disciplinado y habituado a trabajar bajo metodologías ágiles (**Scrum**).
 - ☕ **Fuera del código:** apasionado por las motos, el café de especialidad (barista) y el aprendizaje constante.
 
----
+> **Mi lema:** *"Si lo puedes soñar, lo puedes lograr."*
 
-### 💻 Tech Stack & Habilidades
+</td>
+<td width="45%" valign="top">
 
-#### Fuerte / Uso frecuente
+<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, ubicación, stack y estado" />
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 Mi misión
+Desarrollar sitios web, aplicaciones y automatizaciones que conviertan necesidades reales de personas y negocios en herramientas **claras, útiles y eficientes**, aprendiendo en cada proyecto.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔭 Mi visión
+Seguir creciendo desde las bases técnicas hacia la **Ingeniería en Sistemas**, participando en proyectos de software de impacto y consolidando soluciones digitales sólidas junto a equipos ágiles.
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/🤝_Trabajo_en_equipo_(Scrum)-080d1a?style=flat-square" alt="Trabajo en equipo Scrum" />
+  <img src="https://img.shields.io/badge/⚡_Proactivo-080d1a?style=flat-square" alt="Proactivo" />
+  <img src="https://img.shields.io/badge/🎯_Disciplinado-080d1a?style=flat-square" alt="Disciplinado" />
+  <img src="https://img.shields.io/badge/🧩_Resolución_de_problemas-080d1a?style=flat-square" alt="Resolución de problemas" />
+  <img src="https://img.shields.io/badge/📚_Autodidacta-080d1a?style=flat-square" alt="Autodidacta" />
 </p>
 
-#### Mejorando conocimientos
+<br/>
+
+<!-- ═══════════════ 02 · LO QUE HAGO ═══════════════ -->
+<img src="assets/headers/stack.svg" width="100%" alt="02 — Lo que hago" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Evolution_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Evolution API" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="assets/services.svg" width="100%" alt="Desarrollo Web · Automatización e IA · Datos y Lógica · Sistemas e Infra" />
 </p>
+
+<div align="center">
+
+| | |
+| :--- | :--- |
+| **⭐ Fuerte / Uso frecuente** | <img src="https://skillicons.dev/icons?i=python,js,supabase,git,github&theme=dark" height="42" alt="Python, JavaScript, Supabase, Git, GitHub" /> |
+| **🤖 Automatización & APIs** | <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Evolution_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Evolution API" /> |
+| **📈 Mejorando (Web & Frontend)** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,vercel&theme=dark" height="42" alt="React, Next.js, HTML5, CSS3, Vercel" /> |
+| **⚙️ Mejorando (Infraestructura)** | <img src="https://skillicons.dev/icons?i=docker,nginx,vscode&theme=dark" height="42" alt="Docker, Nginx, VS Code" /> |
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ 03 · PROYECTOS ═══════════════ -->
+<img src="assets/headers/proyectos.svg" width="100%" alt="03 — Proyectos destacados" />
+
+<p align="center">
+  <a href="https://verdemanzana.vercel.app"><img src="assets/projects/verdemanzana.svg" width="49%" alt="Verde Manzana — Landing page con menú digital en Vercel" /></a>
+  <a href="https://streetbikers.vercel.app"><img src="assets/projects/streetbikers.svg" width="49%" alt="Street Bikers — Sitio web comercial en Vercel" /></a>
+</p>
+<p align="center">
+  <a href="https://juan-1332.github.io/registro-vacas-santa-barbara/"><img src="assets/projects/santabarbara.svg" width="49%" alt="Registro Vacas Santa Bárbara — App web con Supabase" /></a>
+  <a href="https://juan-1332.github.io/Portafolio/"><img src="assets/projects/portafolio.svg" width="49%" alt="Portafolio Web Personal — Juan Pablo Castro" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/juan-1332/verdemanzana"><img src="https://img.shields.io/badge/Repo_Verde_Manzana-080D1A?style=flat-square&logo=github&logoColor=00FF87" alt="Repo Verde Manzana" /></a>
+  <a href="https://github.com/juan-1332/streetbikers"><img src="https://img.shields.io/badge/Repo_Street_Bikers-080D1A?style=flat-square&logo=github&logoColor=00F2FE" alt="Repo Street Bikers" /></a>
+  <a href="https://github.com/juan-1332/registro-vacas-santa-barbara"><img src="https://img.shields.io/badge/Repo_Santa_Bárbara-080D1A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repo Santa Bárbara" /></a>
+  <a href="https://github.com/juan-1332/Portafolio"><img src="https://img.shields.io/badge/Repo_Portafolio-080D1A?style=flat-square&logo=github&logoColor=A78BFA" alt="Repo Portafolio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/juan-1332?tab=repositories"><img src="https://img.shields.io/badge/Ver_todos_los_repositorios_→-080D1A?style=for-the-badge&logo=github&logoColor=00F2FE" alt="Ver todos los repositorios" /></a>
+</p>
+
+<br/>
+
+<!-- ═══════════════ 04 · LOGROS Y FORMACIÓN ═══════════════ -->
+<img src="assets/headers/logros.svg" width="100%" alt="04 — Logros y formación" />
+
+<p align="center">
+  <img src="assets/logros.svg" width="100%" alt="Campuslands y Pragma S.A. · Admitido UIS · Técnico SENA y Cofundador Overworks" />
+</p>
+
+<br/>
+
+<!-- ═══════════════ 05 · ESTADÍSTICAS ═══════════════ -->
+<!-- Tarjetas propias generadas cada día por scripts/cards.mjs (.github/workflows/cards.yml) -->
+<img src="assets/headers/estadisticas.svg" width="100%" alt="05 — Estadísticas de GitHub" />
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg" />
+    <img src="assets/cards/stats-dark.svg" width="49%" alt="Estadísticas de GitHub" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/cards/stack-light.svg" />
-    <img src="assets/cards/stack-dark.svg" width="100%" alt="Lenguajes" />
+    <img src="assets/cards/stack-dark.svg" width="49%" alt="Lenguajes más usados" />
   </picture>
 </p>
-
----
-
-### 📈 Actividad & Contribuciones
 
 <p align="center">
   <picture>
@@ -94,51 +162,28 @@ Soy **Técnico en Sistemas Teleinformáticos (SENA)** y **Desarrollador de Softw
   </picture>
 </p>
 
----
-
-### 📊 Stats de GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg" />
-    <img src="assets/cards/stats-dark.svg" width="100%" alt="Stats de GitHub" />
-  </picture>
-</p>
-
----
-
-### 🌟 Proyectos Destacados
-
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| 🍏 [**Verde Manzana**](https://verdemanzana.vercel.app) | Landing page con menú digital interactivo, filtros, reservas y pedidos por WhatsApp para restaurante local en Pinchote. ([Código](https://github.com/juan-1332/verdemanzana)) | `HTML5` `CSS3` `JavaScript` `Vercel` |
-| 🏍️ [**Street Bikers**](https://streetbikers.vercel.app) | Sitio web comercial de moto detailing y accesorios con catálogo modular, reels integrados y agendamiento por WhatsApp. ([Código](https://github.com/juan-1332/streetbikers)) | `HTML5` `CSS3` `JavaScript` `Vercel` |
-| 🐄 [**Registro Vacas Santa Bárbara**](https://juan-1332.github.io/registro-vacas-santa-barbara/) | Aplicación web para control y registro ganadero con persistencia en la nube. ([Código](https://github.com/juan-1332/registro-vacas-santa-barbara)) | `JavaScript` `Supabase` `HTML5` `CSS3` |
-| 🌐 [**Portafolio Web Personal**](https://juan-1332.github.io/Portafolio/) | Portafolio interactivo con estética cyber-dark, terminal de código y recorrido formativo. ([Código](https://github.com/juan-1332/Portafolio)) | `HTML5` `Tailwind CSS` `JavaScript` |
-
----
-
-<div align="center">
-  <h3>🤝 ¿Construimos algo juntos?</h3>
-  <p>Abierto a nuevos retos de desarrollo web, automatizaciones y aprendizaje continuo.</p>
-  <a href="https://wa.me/573208301332" target="_blank">
-    <img src="https://img.shields.io/badge/Escribir_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="mailto:juancastrom55@gmail.com">
-    <img src="https://img.shields.io/badge/Enviar_Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://juan-1332.github.io/Portafolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Ver_Portafolio-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00F2FE" alt="Portafolio" />
-  </a>
-</div>
-
 <br/>
 
----
+<!-- ═══════════════ 06 · CONTACTO ═══════════════ -->
+<img src="assets/headers/contacto.svg" width="100%" alt="06 — Contacto" />
 
 <div align="center">
-  <sub><b>© Juan Pablo Castro Manrique — @juan-1332</b></sub>
-  <br/><br/>
-  <em>"Si lo puedes soñar, lo puedes lograr."</em><br/>
-  <sub>Las tarjetas de este perfil se regeneran automáticamente cada día con datos reales de GitHub.</sub>
+
+### ⚡ ¿Construimos algo juntos?
+
+Abierto a **proyectos web, automatizaciones con n8n/IA y nuevos retos de software**.<br/>
+Si tienes una idea o quieres conectar, escríbeme directamente.
+
+<a href="https://wa.me/573208301332"><img src="https://img.shields.io/badge/Escribir_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="mailto:juancastrom55@gmail.com"><img src="https://img.shields.io/badge/Enviar_correo-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://juan-1332.github.io/Portafolio/"><img src="https://img.shields.io/badge/Ver_portafolio-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00F2FE" alt="Portafolio" /></a>
+
+<br/><br/>
+
+<a href="https://github.com/juan-1332"><img src="assets/logo.svg" width="80" alt="Logo JP" /></a>
+
+<sub><b>© 2026 Juan Pablo Castro Manrique</b> · <em>"Si lo puedes soñar, lo puedes lograr."</em></sub>
+
 </div>
+
+<img src="assets/footer.svg" width="100%" alt="" />

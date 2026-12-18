@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+<defs>
+ <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00f2fe"/><stop offset="1" stop-color="#4facfe"/></linearGradient>
+ <style>
+  .p{font:700 15px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;fill:#00f2fe} .p2{font:700 15px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;fill:#4facfe}
+  .cmd{font:600 15px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;fill:#f1f5f9} .out{font:400 15px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;fill:#cbd5e1;white-space:pre}
+  .ti{font:600 13px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;fill:#94a3b8}
+  @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}} .blink{animation:bl 1s step-end infinite}
+ </style>
+</defs>
+<rect x="1.5" y="1.5" width="597" height="447" rx="20" fill="#080d1a" stroke="url(#bd)" stroke-width="1.5"/>
+<path d="M1.5 44V21.5a20 20 0 0 1 20-20h557a20 20 0 0 1 20 20V44z" fill="#0f172a"/>
+<circle cx="26" cy="23" r="6" fill="#fb7185"/><circle cx="46" cy="23" r="6" fill="#fbbf24"/><circle cx="66" cy="23" r="6" fill="#00ff87"/>
+<text x="300" y="28" text-anchor="middle" class="ti">juan@campuslands: ~</text>
+
+<text x="28" y="88" class="p">➜</text><text x="50" y="88" class="p2">~</text><text x="72" y="88" class="cmd">whoami</text>
+<text x="28" y="114" class="out"><tspan fill="#f8fafc" font-weight="700">Juan Pablo Castro</tspan> — SysTech &amp; Dev</text>
+
+<text x="28" y="148" class="p">➜</text><text x="50" y="148" class="p2">~</text><text x="72" y="148" class="cmd">cat ubicacion.txt</text>
+<text x="28" y="174" class="out">Pinchote, Santander · Campuslands · Pragma</text>
+
+<text x="28" y="208" class="p">➜</text><text x="50" y="208" class="p2">~</text><text x="72" y="208" class="cmd">ls stack-fuerte/</text>
+<text x="28" y="234" class="out"><tspan fill="#38bdf8">python</tspan>  <tspan fill="#fde047">javascript</tspan>  <tspan fill="#fb7185">n8n</tspan>  <tspan fill="#00ff87">supabase</tspan>  <tspan fill="#94a3b8">git</tspan></text>
+
+<text x="28" y="268" class="p">➜</text><text x="50" y="268" class="p2">~</text><text x="72" y="268" class="cmd">cat mejorando.txt</text>
+<text x="28" y="294" class="out"><tspan fill="#61dafb">react</tspan>  <tspan fill="#f8fafc">next.js</tspan>  <tspan fill="#38bdf8">docker</tspan>  <tspan fill="#4ade80">nginx</tspan>  <tspan fill="#cbd5e1">vercel</tspan></text>
+
+<text x="28" y="328" class="p">➜</text><text x="50" y="328" class="p2">~</text><text x="72" y="328" class="cmd">cat lema.txt</text>
+<text x="28" y="354" class="out" fill="#00f2fe">"Si lo puedes soñar, lo puedes lograr."</text>
+
+<text x="28" y="388" class="p">➜</text><text x="50" y="388" class="p2">~</text><text x="72" y="388" class="cmd">./estado.sh</text>
+<text x="28" y="414" class="out"><tspan fill="#00ff87">✓</tspan> Construyendo web y automatizaciones reales</text>
+<rect x="478" y="400" width="9" height="17" fill="#00f2fe" class="blink"/>
+</svg>

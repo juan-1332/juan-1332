@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1d35"/><stop offset=".6" stop-color="#080f1f"/><stop offset="1" stop-color="#0c1b30"/></linearGradient>
+ <radialGradient id="gl" cx=".95" cy="0" r=".7"><stop offset="0" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#4facfe"/></linearGradient>
+ <style>
+  .t{font:800 26px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#f8fafc}
+  .d{font:400 16.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#94a3b8}
+  .tag{font:700 13.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#e0f2fe}
+  .b{font:800 11.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#080d1a;letter-spacing:1px}
+  .ar{font:800 26px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#38bdf8}
+  @keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+  .glow{animation:pulse 5s ease-in-out infinite}
+  @keyframes slide{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+  .mv{animation:slide 2.2s ease-in-out infinite}
+ </style>
+</defs>
+<rect x="1.5" y="1.5" width="597" height="277" rx="26" fill="url(#bg)" stroke="#38bdf8" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="597" height="277" rx="26" fill="url(#gl)" class="glow"/>
+<rect x="40" y="0" width="90" height="4" rx="2" fill="url(#bar)"/>
+<g transform="translate(40,38)">
+ <rect width="52" height="52" rx="14" fill="#070d1c" fill-opacity=".75" stroke="#38bdf8" stroke-opacity=".85"/>
+ <g transform="translate(26,26)" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-7" rx="11" ry="4"/><path d="M-11 -7v14c0 2.2 4.9 4 11 4s11-1.8 11-4V-7"/></g>
+</g>
+<text x="108" y="73" class="t">Vacas Santa Bárbara</text>
+<rect x="468" y="44" width="92" height="24" rx="12" fill="#38bdf8"/>
+<text x="514" y="60" text-anchor="middle" class="b">SUPABASE</text>
+<text y="130" class="d"><tspan x="40" dy="0">Aplicación web para control y registro ganadero</tspan><tspan x="40" dy="25">en tiempo real, con persistencia en la nube y</tspan><tspan x="40" dy="25">gestión práctica desde el navegador.</tspan></text>
+<rect x="40" y="214" width="118" height="30" rx="15" fill="#0f172a" fill-opacity=".85" stroke="#38bdf8" stroke-opacity=".55"/><text x="99" y="234" text-anchor="middle" class="tag">JavaScript</text><rect x="168" y="214" width="100" height="30" rx="15" fill="#0f172a" fill-opacity=".85" stroke="#38bdf8" stroke-opacity=".55"/><text x="218" y="234" text-anchor="middle" class="tag">Supabase</text><rect x="277.6" y="214" width="72" height="30" rx="15" fill="#0f172a" fill-opacity=".85" stroke="#38bdf8" stroke-opacity=".55"/><text x="314" y="234" text-anchor="middle" class="tag">HTML5</text><rect x="359.6" y="214" width="66" height="30" rx="15" fill="#0f172a" fill-opacity=".85" stroke="#38bdf8" stroke-opacity=".55"/><text x="393" y="234" text-anchor="middle" class="tag">CSS3</text>
+<text x="556" y="238" text-anchor="end" class="ar mv">→</text>
+</svg>
