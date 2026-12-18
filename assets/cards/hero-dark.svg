@@ -42,8 +42,12 @@
       <text x="414" y="246" font-size="15" fill="#f1f5f9">JavaScript</text>
     </g><g class="fade" style="animation-delay:0.45999999999999996s">
       <rect x="528" y="222" width="138" height="38" rx="19" fill="#0f172a" stroke="#1e3a5f"/>
-      <circle cx="550" cy="241" r="6" fill="#3572A5"/>
-      <text x="564" y="246" font-size="15" fill="#f1f5f9">Python</text>
+      <circle cx="550" cy="241" r="6" fill="#663399"/>
+      <text x="564" y="246" font-size="15" fill="#f1f5f9">CSS</text>
+    </g><g class="fade" style="animation-delay:0.54s">
+      <rect x="678" y="222" width="138" height="38" rx="19" fill="#0f172a" stroke="#1e3a5f"/>
+      <circle cx="700" cy="241" r="6" fill="#3572A5"/>
+      <text x="714" y="246" font-size="15" fill="#f1f5f9">Python</text>
     </g>
   <text x="1160" y="274" font-size="12" text-anchor="end" fill="#475569">actualizado 18 de dic de 2026</text>
 </svg>
