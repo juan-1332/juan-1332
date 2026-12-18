@@ -111,8 +111,8 @@ Soy **Técnico en Sistemas Teleinformáticos (SENA)** y **Desarrollador de Softw
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| 🍏 **Verde Manzana** | Landing page desarrollada para negocio local, enfocada en presencia digital clara y despliegue rápido en la nube. *(Despliegue en Vercel)* | `HTML5` `CSS3` `JavaScript` `Vercel` |
-| 🏍️ **Street Bikers** | Aplicación web comercial enfocada en el sector motero, con diseño moderno y despliegue continuo en la nube. *(Despliegue en Vercel)* | `Next.js` `React` `Vercel` |
+| 🍏 [**Verde Manzana**](https://verdemanzana.vercel.app) | Landing page con menú digital interactivo, filtros, reservas y pedidos por WhatsApp para restaurante local en Pinchote. ([Código](https://github.com/juan-1332/verdemanzana)) | `HTML5` `CSS3` `JavaScript` `Vercel` |
+| 🏍️ [**Street Bikers**](https://streetbikers.vercel.app) | Sitio web comercial de moto detailing y accesorios con catálogo modular, reels integrados y agendamiento por WhatsApp. ([Código](https://github.com/juan-1332/streetbikers)) | `HTML5` `CSS3` `JavaScript` `Vercel` |
 | 🐄 [**Registro Vacas Santa Bárbara**](https://juan-1332.github.io/registro-vacas-santa-barbara/) | Aplicación web para control y registro ganadero con persistencia en la nube. ([Código](https://github.com/juan-1332/registro-vacas-santa-barbara)) | `JavaScript` `Supabase` `HTML5` `CSS3` |
 | 🌐 [**Portafolio Web Personal**](https://juan-1332.github.io/Portafolio/) | Portafolio interactivo con estética cyber-dark, terminal de código y recorrido formativo. ([Código](https://github.com/juan-1332/Portafolio)) | `HTML5` `Tailwind CSS` `JavaScript` |
 
