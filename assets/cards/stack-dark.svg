@@ -17,31 +17,31 @@
   <rect x="14" y="14" width="1172" height="278" rx="16" fill="#0f172a" fill-opacity=".65" stroke="#1e3a5f"/>
   <text x="44" y="66" font-size="30" font-weight="700" fill="#f1f5f9">Language Stack</text>
   <text x="44" y="94" font-size="16" font-weight="600" fill="#00f2fe">Lenguajes ponderados por tamaño de código</text>
-  <text x="1156" y="66" font-size="15" font-weight="600" text-anchor="end" fill="#4facfe">14 repos públicos analizados</text>
+  <text x="1156" y="66" font-size="15" font-weight="600" text-anchor="end" fill="#4facfe">16 repos públicos analizados</text>
   <g class="fade" style="animation-delay:0s">
       <circle cx="54" cy="130" r="7" fill="#e34c26"/>
       <text x="74" y="136" font-size="18" font-weight="600" fill="#f1f5f9">HTML</text>
-      <text x="330" y="136" font-size="17" text-anchor="end" fill="#94a3b8">50.3%</text>
+      <text x="330" y="136" font-size="17" text-anchor="end" fill="#94a3b8">46.3%</text>
       <rect x="360" y="121" width="760" height="14" rx="7" fill="#1e3a5f" fill-opacity=".6"/>
       <rect class="grow" style="animation-delay:0.2s" x="360" y="121" width="620.0" height="14" rx="7" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.08s">
       <circle cx="54" cy="174" r="7" fill="#f1e05a"/>
       <text x="74" y="180" font-size="18" font-weight="600" fill="#f1f5f9">JavaScript</text>
-      <text x="330" y="180" font-size="17" text-anchor="end" fill="#94a3b8">31.0%</text>
+      <text x="330" y="180" font-size="17" text-anchor="end" fill="#94a3b8">32.5%</text>
       <rect x="360" y="165" width="760" height="14" rx="7" fill="#1e3a5f" fill-opacity=".6"/>
-      <rect class="grow" style="animation-delay:0.28s" x="360" y="165" width="382.2" height="14" rx="7" fill="url(#bar)"/>
+      <rect class="grow" style="animation-delay:0.28s" x="360" y="165" width="435.7" height="14" rx="7" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.16s">
       <circle cx="54" cy="218" r="7" fill="#663399"/>
       <text x="74" y="224" font-size="18" font-weight="600" fill="#f1f5f9">CSS</text>
-      <text x="330" y="224" font-size="17" text-anchor="end" fill="#94a3b8">12.2%</text>
+      <text x="330" y="224" font-size="17" text-anchor="end" fill="#94a3b8">15.8%</text>
       <rect x="360" y="209" width="760" height="14" rx="7" fill="#1e3a5f" fill-opacity=".6"/>
-      <rect class="grow" style="animation-delay:0.36s" x="360" y="209" width="150.2" height="14" rx="7" fill="url(#bar)"/>
+      <rect class="grow" style="animation-delay:0.36s" x="360" y="209" width="211.9" height="14" rx="7" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.24s">
       <circle cx="54" cy="262" r="7" fill="#3572A5"/>
       <text x="74" y="268" font-size="18" font-weight="600" fill="#f1f5f9">Python</text>
-      <text x="330" y="268" font-size="17" text-anchor="end" fill="#94a3b8">6.6%</text>
+      <text x="330" y="268" font-size="17" text-anchor="end" fill="#94a3b8">5.3%</text>
       <rect x="360" y="253" width="760" height="14" rx="7" fill="#1e3a5f" fill-opacity=".6"/>
-      <rect class="grow" style="animation-delay:0.44s" x="360" y="253" width="81.3" height="14" rx="7" fill="url(#bar)"/>
+      <rect class="grow" style="animation-delay:0.44s" x="360" y="253" width="71.3" height="14" rx="7" fill="url(#bar)"/>
     </g>
-  <text x="1160" y="280" font-size="12" text-anchor="end" fill="#475569">actualizado 18 de dic de 2026</text>
+  <text x="1160" y="280" font-size="12" text-anchor="end" fill="#475569">actualizado 19 de dic de 2026</text>
 </svg>

@@ -21,13 +21,13 @@
   <g class="fade" style="animation-delay:0s">
       <rect x="44" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#bae6fd"/>
       <text x="66" y="144" font-size="15" font-weight="600" fill="#475569">Repos públicos</text>
-      <text x="66" y="186" font-size="36" font-weight="800" fill="#0f172a">14</text>
+      <text x="66" y="186" font-size="36" font-weight="800" fill="#0f172a">16</text>
       <rect x="66" y="200" width="216" height="6" rx="3" fill="#bae6fd"/>
-      <rect class="grow" x="66" y="200" width="36.9" height="6" rx="3" fill="url(#bar)"/>
+      <rect class="grow" x="66" y="200" width="40.2" height="6" rx="3" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.08s">
       <rect x="328" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#bae6fd"/>
       <text x="350" y="144" font-size="15" font-weight="600" fill="#475569">Commits (año)</text>
-      <text x="350" y="186" font-size="36" font-weight="800" fill="#0f172a">82</text>
+      <text x="350" y="186" font-size="36" font-weight="800" fill="#0f172a">86</text>
       <rect x="350" y="200" width="216" height="6" rx="3" fill="#bae6fd"/>
       <rect class="grow" x="350" y="200" width="216.0" height="6" rx="3" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.16s">
@@ -43,5 +43,5 @@
       <rect x="918" y="200" width="216" height="6" rx="3" fill="#bae6fd"/>
       <rect class="grow" x="918" y="200" width="6.0" height="6" rx="3" fill="url(#bar)"/>
     </g>
-  <text x="1160" y="224" font-size="12" text-anchor="end" fill="#94a3b8">actualizado 18 de dic de 2026</text>
+  <text x="1160" y="224" font-size="12" text-anchor="end" fill="#94a3b8">actualizado 19 de dic de 2026</text>
 </svg>
